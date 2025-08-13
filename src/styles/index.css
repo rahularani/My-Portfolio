@@ -1,0 +1,69 @@
+/* ==== RESET & BASE ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0a0a14;
+  color: white;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ==== SCROLLBAR (optional) ==== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1c1c2b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ffcc;
+  border-radius: 10px;
+}
+
+/* ==== HEADINGS ==== */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* ==== SECTIONS ==== */
+section {
+  padding: 60px 30px;
+}
+
+/* ==== CONTAINERS ==== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+}

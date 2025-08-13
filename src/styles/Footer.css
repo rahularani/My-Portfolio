@@ -1,0 +1,47 @@
+.footer {
+  background-color: #0f0f1a;
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 1px solid #222;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.footer h3 {
+  color: #00ffcc;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #ccc;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #00ffcc;
+}
+
+/* Optional fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  } to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
